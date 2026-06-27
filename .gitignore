@@ -1,0 +1,15 @@
+# Data (download separately, see README — license restricts redistribution)
+fifa_players.csv
+*.csv
+!summary_statistics.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
